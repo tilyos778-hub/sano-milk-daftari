@@ -198,6 +198,8 @@ th.n{color:var(--muted);font-weight:600}
 <style>
 .tm{color:var(--teal);font-size:.76rem;font-weight:600}
 .kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1100px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.kpi .v{font-size:1.2rem}.kpi{min-height:118px;padding:14px 12px 12px}}
 .kpi.hero{background:linear-gradient(160deg,rgba(232,194,122,.22),rgba(232,194,122,.05));border-color:rgba(232,194,122,.4)}
 .kpi.hero .v{color:var(--gold)}
 .sumrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
