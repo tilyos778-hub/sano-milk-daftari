@@ -10,6 +10,7 @@ Sano milk va zavod o'rtasidagi hisob-kitob daftari: zavoddan kelgan yuk, kunlik 
 - **Sklad** — zavoddan kelgan mahsulotlar jamlanmasi.
 - **Zavodga berilgan pul** — to'lovlar va qolgan qarz.
 - **Mahsulot qo'shish** — mahsulot nomi, firmasi, zavod va sotuv narxi.
+- **Korzinka** — mahsulotlarni tanlab, miqdor va narxini ko'rib, bir bosishda kirim qilish va zavodga beriladigan pulni yozish.
 
 ## Ishlatish
 
